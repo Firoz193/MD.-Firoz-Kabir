@@ -44,7 +44,7 @@ void KMP(string& text, string& pattern){
         }
     }
 
-    cout << pattern << " is not fouond of " << text << endl;
+    cout << pattern << " is not found of " << text << endl;
     return;
 }
 
